@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULÁRIO</title>
+</head>
+<body>
+
+    <main>
+       <!--"form" é o container principal do formulario, onde guarda todos os campos-->
+       <!--"action" é um atributo que define o destino dos dados do formulario-->
+        <form action="">
+            <fieldset>
+                <legend>Preencha os campos abaixo</legend>
+
+
+               <div>
+                <!--"label"faz a etiqueta-->
+                <label for="Nome"> Nome: </label>
+             <!--"input" é o campo onde irão colocar os dados, ele sempre terá ligação com a "label"-->
+             <input type="text" name="Nome" id="Nome" placeholder="Digite seu nome">
+             </div>
+
+             <div>
+             <label for="email">E-mail:</label>
+             <input type="email" name="email" id="email"
+             placeholder="exemplo@email.com">
+             </div>
+
+             <div>
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+             </div>
+
+             <div>
+                <label for="Data">Data de Nascimento</label>
+                <input type="date" name="Data" id="DatadeNascimento">
+             </div>
+
+             <div>
+                <label for="nomeDaMae">Nome da Mãe:</label>
+                <input type="text" name="nomeDaMae" id="nomeDaMae" placeholder="Digite o nome da sua mâe">
+             </div>
+
+             <div>
+                <label for="estado">Estado:</label>
+                <select name="estado" id="estado">
+                    <option value="AC">AC</option>
+                    <option value="RJ">RJ</option>
+                    <option value="SP">SP</option>
+                    <option value="ES">ES</option>
+                </select>
+            </div>
+            </fieldset>
+
+            <fieldset>
+                <!--CHECKBOX é uma "caixinha" que da a opção de selecionar/aceitar-->
+                <!--checked é um atributo que já deixa a caixinha selecionada automaticamente-->
+                <div>
+                <input type="checkbox" name="novidades" id="novidades" checked>
+                <label for="novidades">Quero receber novidades no meu e-mail</label>
+
+                <input type="checkbox" name="dados" id="dados">
+                <label for="dados">Estou ciente dos dados cadastrados</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <!--O input do tipo "radio", precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo-->
+                <legend> Selecione seu gênero</legend>
+
+                <input type="radio" name="genero" id="masculino">
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" name="genero" id="feminino">
+                <label for="feminino">Feminino</label>
+
+                <input type="radio" name="genero" id="outro">
+                <label for="outro">Prefiro não informar</label>
+            </fieldset>
+            
+
+        </form>
+    </main>
+</body>
+</html>
